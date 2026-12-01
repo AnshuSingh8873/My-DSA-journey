@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/0069-sqrtx) |
+| [1201-ugly-number-iii](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/1201-ugly-number-iii) |
 ## Sorting
 |  |
 | ------- |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0069-sqrtx](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/0209-minimum-size-subarray-sum) |
+| [1201-ugly-number-iii](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/1201-ugly-number-iii) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -143,4 +145,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/0069-sqrtx) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/1201-ugly-number-iii) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
