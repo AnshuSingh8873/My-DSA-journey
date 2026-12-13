@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/0049-group-anagrams) |
 | [0424-longest-repeating-character-replacement](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/0567-permutation-in-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/1844-replace-all-digits-with-characters) |
 ## Sliding Window
 |  |
 | ------- |
