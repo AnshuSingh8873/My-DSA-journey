@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/0977-squares-of-a-sorted-array) |
 | [2256-minimum-average-difference](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/2256-minimum-average-difference) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Two Pointers
 |  |
 | ------- |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/0042-trapping-rain-water) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Stack
 |  |
 | ------- |
