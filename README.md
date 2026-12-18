@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/0209-minimum-size-subarray-sum) |
 | [0896-monotonic-array](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/0896-monotonic-array) |
 | [0904-fruit-into-baskets](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/0904-fruit-into-baskets) |
+| [0932-beautiful-array](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/0932-beautiful-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/0977-squares-of-a-sorted-array) |
 | [2256-minimum-average-difference](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/2256-minimum-average-difference) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/0069-sqrtx) |
+| [0932-beautiful-array](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/0932-beautiful-array) |
 | [1201-ugly-number-iii](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/1201-ugly-number-iii) |
 ## Sorting
 |  |
@@ -179,4 +181,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/1201-ugly-number-iii) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0932-beautiful-array](https://github.com/AnshuSingh8873/My-DSA-journey/tree/master/0932-beautiful-array) |
 <!---LeetCode Topics End-->
